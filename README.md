@@ -16,5 +16,4 @@ I enjoy understanding both the code and what runs underneath—from setting up s
 
 #### GitHub Activity
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=luisnzx&show_icons=true&theme=tokyonight&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=luisnzx&layout=compact&theme=tokyonight&hide_border=true)
+![GitHub Streak](https://streak-stats.demolab.com?user=luisnzx&theme=tokyonight&hide_border=true)
