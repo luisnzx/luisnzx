@@ -17,3 +17,5 @@ I enjoy understanding both the code and what runs underneath—from setting up s
 #### GitHub Activity
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=luisnzx&theme=tokyonight&hide_border=true)
+
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=luisnzx&theme=tokyo-night&hide_border=true)
