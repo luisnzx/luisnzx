@@ -2,7 +2,7 @@
 
 Final-year **Multi-platform Application Development (DAM)** student at IES Antonio José Cavanilles (Alicante, Spain) with a background in **IT Systems and Networks (SMR)**.
 
-I enjoy understanding both the code and what runs underneath from setting up servers and configuring networks to building the final application. Currently looking for internship opportunities (FCT) and real-world software development experience.
+I enjoy understanding both the code and what runs underneath from setting up servers and configuring networks to building the final application. Currently looking for internship opportunities (FCT) and real world software development experience.
 
 🔗 [LinkedIn](https://www.linkedin.com/in/luis-nugent-24042a364/) · luinugcuc@alu.edu.gva.es
 
